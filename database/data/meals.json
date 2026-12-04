@@ -1,0 +1,362 @@
+[
+  {
+    "goal": "Weight Loss",
+    "meal_type": "Breakfast",
+    "name": "Veggie Egg-White Omelet with Toast",
+    "description": "Egg whites cooked with spinach, tomato, and peppers, served with one slice of whole-grain toast.",
+    "calories": 300,
+    "protein_g": 24,
+    "carbs_g": 28,
+    "fat_g": 9
+  },
+  {
+    "goal": "Weight Loss",
+    "meal_type": "Breakfast",
+    "name": "Greek Yogurt with Berries and Chia",
+    "description": "Plain nonfat Greek yogurt topped with mixed berries and a teaspoon of chia seeds.",
+    "calories": 280,
+    "protein_g": 20,
+    "carbs_g": 32,
+    "fat_g": 8
+  },
+  {
+    "goal": "Weight Loss",
+    "meal_type": "Breakfast",
+    "name": "Apple Cinnamon Oatmeal",
+    "description": "Rolled oats cooked in water with diced apple and cinnamon.",
+    "calories": 310,
+    "protein_g": 10,
+    "carbs_g": 54,
+    "fat_g": 6
+  },
+  {
+    "goal": "Weight Loss",
+    "meal_type": "Lunch",
+    "name": "Grilled Chicken Salad",
+    "description": "Grilled chicken breast over mixed greens, cucumber, and tomato with a light olive oil vinaigrette.",
+    "calories": 430,
+    "protein_g": 40,
+    "carbs_g": 18,
+    "fat_g": 22
+  },
+  {
+    "goal": "Weight Loss",
+    "meal_type": "Lunch",
+    "name": "Turkey and Veggie Wrap",
+    "description": "Sliced turkey breast, lettuce, tomato, and mustard in a whole-wheat tortilla.",
+    "calories": 390,
+    "protein_g": 30,
+    "carbs_g": 40,
+    "fat_g": 12
+  },
+  {
+    "goal": "Weight Loss",
+    "meal_type": "Lunch",
+    "name": "Lentil Soup with Side Salad",
+    "description": "Vegetable and lentil soup served with a small green salad.",
+    "calories": 380,
+    "protein_g": 22,
+    "carbs_g": 54,
+    "fat_g": 8
+  },
+  {
+    "goal": "Weight Loss",
+    "meal_type": "Dinner",
+    "name": "Baked Salmon with Broccoli and Quinoa",
+    "description": "Oven-baked salmon fillet with steamed broccoli and half a cup of quinoa.",
+    "calories": 470,
+    "protein_g": 38,
+    "carbs_g": 35,
+    "fat_g": 20
+  },
+  {
+    "goal": "Weight Loss",
+    "meal_type": "Dinner",
+    "name": "Chicken Stir-Fry with Brown Rice",
+    "description": "Chicken breast stir-fried with mixed vegetables and served over a small portion of brown rice.",
+    "calories": 440,
+    "protein_g": 36,
+    "carbs_g": 48,
+    "fat_g": 11
+  },
+  {
+    "goal": "Weight Loss",
+    "meal_type": "Dinner",
+    "name": "Zucchini Noodles with Turkey Meatballs",
+    "description": "Spiralized zucchini with baked turkey meatballs and tomato sauce.",
+    "calories": 390,
+    "protein_g": 35,
+    "carbs_g": 22,
+    "fat_g": 18
+  },
+  {
+    "goal": "Weight Loss",
+    "meal_type": "Snack",
+    "name": "Apple with Almond Butter",
+    "description": "One medium apple with a tablespoon of almond butter.",
+    "calories": 200,
+    "protein_g": 4,
+    "carbs_g": 25,
+    "fat_g": 9
+  },
+  {
+    "goal": "Weight Loss",
+    "meal_type": "Snack",
+    "name": "Cottage Cheese with Cucumber",
+    "description": "Half a cup of low-fat cottage cheese with sliced cucumber.",
+    "calories": 120,
+    "protein_g": 14,
+    "carbs_g": 6,
+    "fat_g": 4
+  },
+  {
+    "goal": "Weight Loss",
+    "meal_type": "Snack",
+    "name": "Carrot Sticks with Hummus",
+    "description": "Raw carrot sticks with two tablespoons of hummus.",
+    "calories": 150,
+    "protein_g": 5,
+    "carbs_g": 18,
+    "fat_g": 7
+  },
+  {
+    "goal": "Weight Gain",
+    "meal_type": "Breakfast",
+    "name": "Peanut Butter Banana Oatmeal",
+    "description": "Oats cooked in whole milk with a banana and two tablespoons of peanut butter.",
+    "calories": 650,
+    "protein_g": 25,
+    "carbs_g": 85,
+    "fat_g": 24
+  },
+  {
+    "goal": "Weight Gain",
+    "meal_type": "Breakfast",
+    "name": "Three-Egg Scramble with Avocado Toast",
+    "description": "Eggs scrambled with cheese, served with avocado on two slices of whole-grain toast.",
+    "calories": 610,
+    "protein_g": 32,
+    "carbs_g": 34,
+    "fat_g": 38
+  },
+  {
+    "goal": "Weight Gain",
+    "meal_type": "Breakfast",
+    "name": "Mass Gainer Smoothie",
+    "description": "Whole milk blended with oats, banana, peanut butter, and a scoop of protein powder.",
+    "calories": 700,
+    "protein_g": 40,
+    "carbs_g": 80,
+    "fat_g": 25
+  },
+  {
+    "goal": "Weight Gain",
+    "meal_type": "Lunch",
+    "name": "Chicken Burrito Bowl",
+    "description": "Grilled chicken, rice, black beans, cheese, and guacamole.",
+    "calories": 740,
+    "protein_g": 45,
+    "carbs_g": 90,
+    "fat_g": 22
+  },
+  {
+    "goal": "Weight Gain",
+    "meal_type": "Lunch",
+    "name": "Beef and Vegetable Pasta",
+    "description": "Pasta with lean ground beef, vegetables, and olive oil.",
+    "calories": 800,
+    "protein_g": 42,
+    "carbs_g": 95,
+    "fat_g": 28
+  },
+  {
+    "goal": "Weight Gain",
+    "meal_type": "Lunch",
+    "name": "Tuna and Cheese Sandwich with Fruit",
+    "description": "Tuna salad and cheese on whole-grain bread, with a piece of fruit on the side.",
+    "calories": 630,
+    "protein_g": 38,
+    "carbs_g": 70,
+    "fat_g": 22
+  },
+  {
+    "goal": "Weight Gain",
+    "meal_type": "Dinner",
+    "name": "Steak with Baked Potato",
+    "description": "Sirloin steak with a large baked potato and buttered vegetables.",
+    "calories": 780,
+    "protein_g": 50,
+    "carbs_g": 60,
+    "fat_g": 38
+  },
+  {
+    "goal": "Weight Gain",
+    "meal_type": "Dinner",
+    "name": "Salmon with Rice and Sweet Potato",
+    "description": "Baked salmon with white rice and roasted sweet potato.",
+    "calories": 740,
+    "protein_g": 42,
+    "carbs_g": 80,
+    "fat_g": 28
+  },
+  {
+    "goal": "Weight Gain",
+    "meal_type": "Dinner",
+    "name": "Chicken Thigh with Creamy Pasta",
+    "description": "Roasted chicken thigh served over pasta in a light cream sauce.",
+    "calories": 800,
+    "protein_g": 48,
+    "carbs_g": 85,
+    "fat_g": 30
+  },
+  {
+    "goal": "Weight Gain",
+    "meal_type": "Snack",
+    "name": "Trail Mix",
+    "description": "A mix of nuts, raisins, and dark chocolate pieces.",
+    "calories": 350,
+    "protein_g": 9,
+    "carbs_g": 35,
+    "fat_g": 20
+  },
+  {
+    "goal": "Weight Gain",
+    "meal_type": "Snack",
+    "name": "Whole Milk Yogurt with Granola and Honey",
+    "description": "Whole milk Greek yogurt topped with granola and a drizzle of honey.",
+    "calories": 400,
+    "protein_g": 20,
+    "carbs_g": 45,
+    "fat_g": 15
+  },
+  {
+    "goal": "Weight Gain",
+    "meal_type": "Snack",
+    "name": "Peanut Butter Banana Sandwich",
+    "description": "Peanut butter and sliced banana on whole-grain bread.",
+    "calories": 450,
+    "protein_g": 14,
+    "carbs_g": 55,
+    "fat_g": 20
+  },
+  {
+    "goal": "General Fitness",
+    "meal_type": "Breakfast",
+    "name": "Scrambled Eggs with Toast and Fruit",
+    "description": "Two scrambled eggs with whole-grain toast and a piece of fruit.",
+    "calories": 390,
+    "protein_g": 22,
+    "carbs_g": 40,
+    "fat_g": 16
+  },
+  {
+    "goal": "General Fitness",
+    "meal_type": "Breakfast",
+    "name": "Greek Yogurt Parfait",
+    "description": "Greek yogurt layered with granola and mixed berries.",
+    "calories": 380,
+    "protein_g": 22,
+    "carbs_g": 50,
+    "fat_g": 10
+  },
+  {
+    "goal": "General Fitness",
+    "meal_type": "Breakfast",
+    "name": "Avocado Toast with Poached Egg",
+    "description": "Whole-grain toast topped with mashed avocado and a poached egg.",
+    "calories": 380,
+    "protein_g": 15,
+    "carbs_g": 34,
+    "fat_g": 21
+  },
+  {
+    "goal": "General Fitness",
+    "meal_type": "Lunch",
+    "name": "Chicken, Brown Rice, and Roasted Vegetables",
+    "description": "Grilled chicken breast with brown rice and oven-roasted vegetables.",
+    "calories": 540,
+    "protein_g": 42,
+    "carbs_g": 58,
+    "fat_g": 15
+  },
+  {
+    "goal": "General Fitness",
+    "meal_type": "Lunch",
+    "name": "Tuna Sandwich with Side Salad",
+    "description": "Tuna salad on whole-grain bread with a small green salad.",
+    "calories": 500,
+    "protein_g": 34,
+    "carbs_g": 50,
+    "fat_g": 18
+  },
+  {
+    "goal": "General Fitness",
+    "meal_type": "Lunch",
+    "name": "Chickpea Quinoa Bowl",
+    "description": "Quinoa topped with chickpeas, fresh vegetables, and tahini dressing.",
+    "calories": 520,
+    "protein_g": 20,
+    "carbs_g": 70,
+    "fat_g": 18
+  },
+  {
+    "goal": "General Fitness",
+    "meal_type": "Dinner",
+    "name": "Baked Cod with Sweet Potato",
+    "description": "Baked cod fillet with roasted sweet potato and green beans.",
+    "calories": 480,
+    "protein_g": 38,
+    "carbs_g": 50,
+    "fat_g": 14
+  },
+  {
+    "goal": "General Fitness",
+    "meal_type": "Dinner",
+    "name": "Beef and Vegetable Stir-Fry",
+    "description": "Lean beef strips stir-fried with mixed vegetables and served over noodles.",
+    "calories": 600,
+    "protein_g": 40,
+    "carbs_g": 60,
+    "fat_g": 22
+  },
+  {
+    "goal": "General Fitness",
+    "meal_type": "Dinner",
+    "name": "Turkey and Bean Chili",
+    "description": "Ground turkey simmered with beans, tomatoes, and spices.",
+    "calories": 510,
+    "protein_g": 38,
+    "carbs_g": 54,
+    "fat_g": 16
+  },
+  {
+    "goal": "General Fitness",
+    "meal_type": "Snack",
+    "name": "Banana with Peanut Butter",
+    "description": "One banana with a tablespoon of peanut butter.",
+    "calories": 250,
+    "protein_g": 7,
+    "carbs_g": 32,
+    "fat_g": 11
+  },
+  {
+    "goal": "General Fitness",
+    "meal_type": "Snack",
+    "name": "Almonds and an Orange",
+    "description": "A small handful of almonds with one orange.",
+    "calories": 240,
+    "protein_g": 6,
+    "carbs_g": 22,
+    "fat_g": 14
+  },
+  {
+    "goal": "General Fitness",
+    "meal_type": "Snack",
+    "name": "Protein Shake",
+    "description": "One scoop of whey protein mixed with water.",
+    "calories": 150,
+    "protein_g": 25,
+    "carbs_g": 6,
+    "fat_g": 3
+  }
+]

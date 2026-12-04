@@ -1,0 +1,492 @@
+[
+  {
+    "name": "Bench Press",
+    "muscle_group": "Chest",
+    "level": "Intermediate",
+    "description": "Lie on a bench, lower a barbell to your mid-chest, then press it up until your arms are straight.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Push-Up",
+    "muscle_group": "Chest",
+    "level": "Beginner",
+    "description": "From a plank position, lower your chest to the floor and push back up with your body in a straight line.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Incline Dumbbell Press",
+    "muscle_group": "Chest",
+    "level": "Intermediate",
+    "description": "On an incline bench, press dumbbells from chest level to overhead to target the upper chest.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Dumbbell Fly",
+    "muscle_group": "Chest",
+    "level": "Intermediate",
+    "description": "Lie on a bench and open your arms wide with a slight elbow bend, then bring the dumbbells together over your chest.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Cable Crossover",
+    "muscle_group": "Chest",
+    "level": "Intermediate",
+    "description": "Stand between two high pulleys and pull the handles down and together in front of your body.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Decline Bench Press",
+    "muscle_group": "Chest",
+    "level": "Advanced",
+    "description": "Press a barbell from a decline bench to emphasize the lower chest.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Chest Dip",
+    "muscle_group": "Chest",
+    "level": "Advanced",
+    "description": "On parallel bars, lean forward and lower your body until your chest is level with your hands, then press up.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Incline Push-Up",
+    "muscle_group": "Chest",
+    "level": "Beginner",
+    "description": "Place your hands on a raised surface and perform a push-up, an easier variation for beginners.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Pec Deck Machine",
+    "muscle_group": "Chest",
+    "level": "Beginner",
+    "description": "Sit at the machine and bring the handles together in front of your chest in a controlled arc.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Svend Press",
+    "muscle_group": "Chest",
+    "level": "Beginner",
+    "description": "Squeeze two weight plates together at chest height and press them straight out, then return.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Deadlift",
+    "muscle_group": "Back",
+    "level": "Advanced",
+    "description": "Lift a barbell from the floor to hip height by extending your hips and knees, keeping your back flat.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Pull-Up",
+    "muscle_group": "Back",
+    "level": "Advanced",
+    "description": "Hang from a bar with an overhand grip and pull up until your chin clears the bar.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Chin-Up",
+    "muscle_group": "Back",
+    "level": "Intermediate",
+    "description": "Pull yourself up on a bar with an underhand grip, which also engages the biceps.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Bent-Over Row",
+    "muscle_group": "Back",
+    "level": "Intermediate",
+    "description": "Hinge at the hips and pull a barbell toward your lower ribs, squeezing your shoulder blades together.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Lat Pulldown",
+    "muscle_group": "Back",
+    "level": "Beginner",
+    "description": "Sit at a cable machine and pull the bar down to your upper chest, leading with your elbows.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Seated Cable Row",
+    "muscle_group": "Back",
+    "level": "Beginner",
+    "description": "Sit upright and pull the handle to your abdomen, keeping your chest tall and shoulders back.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "T-Bar Row",
+    "muscle_group": "Back",
+    "level": "Intermediate",
+    "description": "Straddle a landmine bar, hinge forward, and row the weight toward your chest.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Single-Arm Dumbbell Row",
+    "muscle_group": "Back",
+    "level": "Beginner",
+    "description": "Brace one hand on a bench and row a dumbbell up to your hip with the other arm.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Face Pull",
+    "muscle_group": "Back",
+    "level": "Beginner",
+    "description": "Pull a rope attachment from a high cable toward your face, spreading the ends apart to hit the upper back.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Back Extension",
+    "muscle_group": "Back",
+    "level": "Beginner",
+    "description": "On a hyperextension bench, lower your torso and raise it back up to strengthen the lower back.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Barbell Back Squat",
+    "muscle_group": "Legs",
+    "level": "Intermediate",
+    "description": "Rest a barbell on your upper back, squat until your thighs are parallel to the floor, then drive up.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Goblet Squat",
+    "muscle_group": "Legs",
+    "level": "Beginner",
+    "description": "Hold a dumbbell at your chest and squat deeply, keeping your torso upright.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Lunges",
+    "muscle_group": "Legs",
+    "level": "Beginner",
+    "description": "Step forward and lower your back knee toward the floor, then push off the front foot to stand.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Bulgarian Split Squat",
+    "muscle_group": "Legs",
+    "level": "Advanced",
+    "description": "With your rear foot on a bench, lower into a single-leg squat and press back up.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Leg Press",
+    "muscle_group": "Legs",
+    "level": "Beginner",
+    "description": "Sit in the machine and push the platform away with your feet, then lower it with control.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Romanian Deadlift",
+    "muscle_group": "Legs",
+    "level": "Intermediate",
+    "description": "Hinge at the hips with a slight knee bend, lowering the bar along your legs to stretch the hamstrings.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Leg Extension",
+    "muscle_group": "Legs",
+    "level": "Beginner",
+    "description": "Sit in the machine and straighten your knees to lift the pad, targeting the quadriceps.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Leg Curl",
+    "muscle_group": "Legs",
+    "level": "Beginner",
+    "description": "Curl the pad toward your glutes using your hamstrings, on a seated or lying machine.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Standing Calf Raise",
+    "muscle_group": "Legs",
+    "level": "Beginner",
+    "description": "Rise onto the balls of your feet as high as possible, pause, then lower slowly.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Glute Bridge",
+    "muscle_group": "Legs",
+    "level": "Beginner",
+    "description": "Lie on your back with knees bent and drive your hips up, squeezing your glutes at the top.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Overhead Press",
+    "muscle_group": "Shoulders",
+    "level": "Intermediate",
+    "description": "Press a barbell from shoulder height to overhead until your arms are fully extended.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Dumbbell Shoulder Press",
+    "muscle_group": "Shoulders",
+    "level": "Beginner",
+    "description": "Seated or standing, press dumbbells from shoulder height to overhead.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Arnold Press",
+    "muscle_group": "Shoulders",
+    "level": "Intermediate",
+    "description": "Start with palms facing you and rotate them outward as you press the dumbbells overhead.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Lateral Raise",
+    "muscle_group": "Shoulders",
+    "level": "Beginner",
+    "description": "Raise dumbbells out to your sides until they reach shoulder height, then lower slowly.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Front Raise",
+    "muscle_group": "Shoulders",
+    "level": "Beginner",
+    "description": "Lift a dumbbell or plate straight in front of you to shoulder height.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Rear Delt Fly",
+    "muscle_group": "Shoulders",
+    "level": "Intermediate",
+    "description": "Hinge forward and raise dumbbells out to the sides to target the back of the shoulders.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Upright Row",
+    "muscle_group": "Shoulders",
+    "level": "Intermediate",
+    "description": "Pull a barbell straight up along your body to chest height, leading with your elbows.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Pike Push-Up",
+    "muscle_group": "Shoulders",
+    "level": "Advanced",
+    "description": "From a pike position with hips high, lower your head toward the floor and press back up.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Cable Lateral Raise",
+    "muscle_group": "Shoulders",
+    "level": "Intermediate",
+    "description": "Raise a cable handle out to the side to shoulder height for constant tension.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Barbell Shrug",
+    "muscle_group": "Shoulders",
+    "level": "Beginner",
+    "description": "Hold a barbell at your thighs and lift your shoulders straight up toward your ears, then lower.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Barbell Curl",
+    "muscle_group": "Arms",
+    "level": "Beginner",
+    "description": "Curl a barbell from thigh level to your chest, keeping your elbows fixed at your sides.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Dumbbell Bicep Curl",
+    "muscle_group": "Arms",
+    "level": "Beginner",
+    "description": "Curl a dumbbell in each hand toward your shoulders, keeping your elbows close to your body.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Hammer Curl",
+    "muscle_group": "Arms",
+    "level": "Beginner",
+    "description": "Curl dumbbells with palms facing each other to work the biceps and forearms.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Preacher Curl",
+    "muscle_group": "Arms",
+    "level": "Intermediate",
+    "description": "Rest your upper arms on an angled pad and curl the weight, which prevents swinging.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Concentration Curl",
+    "muscle_group": "Arms",
+    "level": "Beginner",
+    "description": "Seated, brace your elbow against your inner thigh and curl a single dumbbell.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Triceps Dip",
+    "muscle_group": "Arms",
+    "level": "Advanced",
+    "description": "Support yourself on parallel bars or a bench edge, lower by bending your elbows, then press up.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Triceps Pushdown",
+    "muscle_group": "Arms",
+    "level": "Beginner",
+    "description": "Push a cable bar or rope down until your arms are straight, keeping your elbows pinned.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Overhead Triceps Extension",
+    "muscle_group": "Arms",
+    "level": "Intermediate",
+    "description": "Hold a dumbbell overhead with both hands, lower it behind your head, then extend your arms.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Skull Crusher",
+    "muscle_group": "Arms",
+    "level": "Advanced",
+    "description": "Lying on a bench, lower a bar toward your forehead by bending your elbows, then extend.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Close-Grip Bench Press",
+    "muscle_group": "Arms",
+    "level": "Intermediate",
+    "description": "Bench press with hands shoulder-width apart to shift the work to the triceps.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Plank",
+    "muscle_group": "Core",
+    "level": "Beginner",
+    "description": "Hold a straight-body position on your forearms and toes, keeping your core tight and hips level.",
+    "exercise_type": "Timed"
+  },
+  {
+    "name": "Side Plank",
+    "muscle_group": "Core",
+    "level": "Intermediate",
+    "description": "Balance on one forearm and the side of your foot, holding your body in a straight line.",
+    "exercise_type": "Timed"
+  },
+  {
+    "name": "Crunch",
+    "muscle_group": "Core",
+    "level": "Beginner",
+    "description": "Lie on your back with knees bent and curl your shoulders off the floor toward your hips.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Bicycle Crunch",
+    "muscle_group": "Core",
+    "level": "Beginner",
+    "description": "Alternate bringing each elbow toward the opposite knee while extending the other leg.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Russian Twist",
+    "muscle_group": "Core",
+    "level": "Intermediate",
+    "description": "Sit with your torso leaned back and rotate your upper body from side to side.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Hanging Leg Raise",
+    "muscle_group": "Core",
+    "level": "Advanced",
+    "description": "Hang from a bar and raise your legs to parallel or higher, then lower slowly.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Mountain Climbers",
+    "muscle_group": "Core",
+    "level": "Intermediate",
+    "description": "From a plank, drive your knees alternately toward your chest at a fast pace.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Dead Bug",
+    "muscle_group": "Core",
+    "level": "Beginner",
+    "description": "Lie on your back and lower opposite arm and leg toward the floor while keeping your lower back flat.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Ab Wheel Rollout",
+    "muscle_group": "Core",
+    "level": "Advanced",
+    "description": "Kneel and roll a wheel forward as far as you can control, then pull back using your abs.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Flutter Kicks",
+    "muscle_group": "Core",
+    "level": "Beginner",
+    "description": "Lie on your back with legs slightly raised and kick them up and down in small alternating motions.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Burpees",
+    "muscle_group": "Full Body",
+    "level": "Intermediate",
+    "description": "Drop into a squat, kick back to a plank, return to a squat, then jump up explosively.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Running",
+    "muscle_group": "Full Body",
+    "level": "Beginner",
+    "description": "Run at a steady, moderate pace to build cardiovascular endurance.",
+    "exercise_type": "Timed"
+  },
+  {
+    "name": "Jump Rope",
+    "muscle_group": "Full Body",
+    "level": "Intermediate",
+    "description": "Swing a rope overhead and jump over it each rotation, landing softly on the balls of your feet.",
+    "exercise_type": "Timed"
+  },
+  {
+    "name": "Rowing Machine",
+    "muscle_group": "Full Body",
+    "level": "Beginner",
+    "description": "Push with your legs, then pull the handle to your chest in one smooth, continuous stroke.",
+    "exercise_type": "Timed"
+  },
+  {
+    "name": "Kettlebell Swing",
+    "muscle_group": "Full Body",
+    "level": "Intermediate",
+    "description": "Hinge at the hips and swing a kettlebell from between your legs to chest height using hip power.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Thruster",
+    "muscle_group": "Full Body",
+    "level": "Advanced",
+    "description": "Squat with weights at your shoulders, then stand and press them overhead in one movement.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Clean and Press",
+    "muscle_group": "Full Body",
+    "level": "Advanced",
+    "description": "Lift a weight from the floor to your shoulders, then press it overhead.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Box Jump",
+    "muscle_group": "Full Body",
+    "level": "Intermediate",
+    "description": "Jump onto a sturdy box with both feet, stand tall, then step back down.",
+    "exercise_type": "Reps"
+  },
+  {
+    "name": "Battle Ropes",
+    "muscle_group": "Full Body",
+    "level": "Intermediate",
+    "description": "Hold the ends of heavy ropes and create alternating or simultaneous waves with fast arm movements.",
+    "exercise_type": "Timed"
+  },
+  {
+    "name": "Yoga Sun Salutation",
+    "muscle_group": "Full Body",
+    "level": "Beginner",
+    "description": "Flow through standing, forward-fold, and plank-to-cobra poses linked with your breathing.",
+    "exercise_type": "Timed"
+  }
+]

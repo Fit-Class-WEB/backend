@@ -1,0 +1,26 @@
+[
+  {
+    "goal": "Weight Loss",
+    "daily_calorie_target": 1600,
+    "protein_percent": 35,
+    "carbs_percent": 35,
+    "fat_percent": 30,
+    "description": "A moderate calorie deficit built around lean protein, vegetables, and high-fiber foods."
+  },
+  {
+    "goal": "Weight Gain",
+    "daily_calorie_target": 2800,
+    "protein_percent": 25,
+    "carbs_percent": 50,
+    "fat_percent": 25,
+    "description": "A calorie surplus with calorie-dense whole foods and plenty of protein to support muscle growth."
+  },
+  {
+    "goal": "General Fitness",
+    "daily_calorie_target": 2000,
+    "protein_percent": 25,
+    "carbs_percent": 50,
+    "fat_percent": 25,
+    "description": "Balanced meals that maintain weight and fuel regular exercise."
+  }
+]
