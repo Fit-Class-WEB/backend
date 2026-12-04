@@ -24,6 +24,12 @@ npm run dev
 
 If `FitClass` already exists, skip the `createdb` command. The API defaults to `http://localhost:5000/api`. If port 5000 is in use, set `PORT=5050` and use `http://localhost:5050/api` in your frontend configuration.
 
+## Neon PostgreSQL
+
+Copy your Neon connection string into `DATABASE_URL` in `.env` and use `sslmode=verify-full` in the URL. The backend uses this connection when `DATABASE_URL` is set. Keep the connection string in the backend environment.
+
+For a new Neon database, run [database/schema.sql](database/schema.sql) in the Neon SQL Editor. Then run `npm run seed` and restart the backend.
+
 ## Integration tests
 
 Create and seed a disposable PostgreSQL database named `fitclass_test`. The tests use the other connection settings in your environment file.
@@ -31,6 +37,6 @@ Create and seed a disposable PostgreSQL database named `fitclass_test`. The test
 ```sh
 createdb -h localhost -p 5432 -U postgres fitclass_test
 psql -h localhost -p 5432 -U postgres -d fitclass_test -v ON_ERROR_STOP=1 -f database/schema.sql
-DB_NAME=fitclass_test npm run seed
-DB_NAME=fitclass_test FITCLASS_TEST_DATABASE=1 npm test
+DATABASE_URL= DB_NAME=fitclass_test npm run seed
+DATABASE_URL= DB_NAME=fitclass_test FITCLASS_TEST_DATABASE=1 npm test
 ```
