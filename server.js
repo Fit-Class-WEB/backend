@@ -12,8 +12,12 @@ const { plans: mealPlanRoutes, items: mealPlanItemRoutes } = require('./routes/m
 const dashboardRoutes = require('./routes/dashboardRoutes');
 
 const app = express();
+const frontendOrigins = [process.env.FRONTEND_URL || 'http://localhost:5173'];
+if (process.env.RENDER_EXTERNAL_HOSTNAME === 'fitclassbackend.onrender.com') {
+  frontendOrigins.push('https://frontend-ecru-nine-50.vercel.app');
+}
 app.disable('x-powered-by');
-app.use(cors({ origin: process.env.FRONTEND_URL || 'http://localhost:5173' }));
+app.use(cors({ origin: frontendOrigins }));
 app.use(express.json({ limit: '32kb' }));
 
 app.get('/', (req, res) => res.send('FitClass Backend is running!'));
